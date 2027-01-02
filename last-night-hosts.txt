@@ -1,4 +1,4 @@
 # mafia-last-night-hosts-v1
-HIKARU_NARU
+manual: HIKARU_NARU
 Zеss
 RuBen4ik
